@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Urbanist:wght@600;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #020617 0%, #0B1220 25%, #1E3A5F 60%, #FDBA74 100%);
+  font-family: 'Rubik', system-ui, sans-serif;
+  color: #F9FAFB;
+}
+
+.hero {
+  min-height: 88vh;
+  display: flex;
+  align-items: center;
+  padding: 6vh 10vw 4vh 10vw;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-family: 'Urbanist', system-ui, sans-serif;
+  font-size: 2.6rem;
+  margin: 0 0 .3rem 0;
+  letter-spacing: 1.7px;
+  color: #F97316;
+}
+
+.hero-text h2 {
+  margin: 0 0 1.2rem 0;
+  font-size: 1.05rem;
+  color: #E5E7EB;
+}
+
+.hero-text p {
+  font-size: .98rem;
+  color: #E5E7EB;
+  margin: 0 0 .9rem 0;
+}
+
+.social-buttons {
+  margin-top: 1.6rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.btn {
+  padding: .6rem 1.8rem;
+  border-radius: 999px;
+  border: none;
+  font-weight: 600;
+  font-size: .96rem;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.9);
+  transition: transform .12s, box-shadow .12s, filter .15s;
+}
+
+.wa {
+  background: linear-gradient(120deg, #22C55E 0%, #16A34A 45%, #065F46 100%);
+  color: #ECFDF5;
+}
+
+.ig {
+  background: linear-gradient(120deg, #E1306C 0%, #F97316 50%, #FFDC80 100%);
+  color: #111827;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.04);
+  box-shadow: 0 14px 40px rgba(15, 23, 42, 0.98);
+}
+
+.small-note {
+  padding: .8rem 10vw 1.6rem 10vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: .82rem;
+  color: #E5E7EB;
+}
+
+.small-note button {
+  padding: .35rem 1.3rem;
+  border-radius: 999px;
+  border: 1px solid #F97316;
+  background: rgba(15, 23, 42, 0.9);
+  color: #F9FAFB;
+  font-weight: 500;
+  font-size: .85rem;
+  cursor: pointer;
+  transition: background .15s, transform .1s, box-shadow .15s;
+}
+
+.small-note button:hover {
+  background: #020617;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.95);
+}
+
+@media (max-width: 780px) {
+  .hero {
+    padding: 5vh 7vw 3vh 7vw;
+    text-align: left;
+  }
+  .small-note {
+    padding: .7rem 7vw 1.3rem 7vw;
+  }
+}
